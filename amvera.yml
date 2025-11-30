@@ -1,0 +1,18 @@
+version: null
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: "20"
+build:
+  skip: false
+  additionalCommands: npm install
+  artifacts:
+    "": ""
+run:
+  scriptName: server.js
+  scriptArguments: ""
+  nodeArguments: ""
+  command: npm run start
+  persistenceMount: /data
+  containerPort: 3000
